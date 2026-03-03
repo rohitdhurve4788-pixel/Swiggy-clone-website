@@ -1,0 +1,871 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.appear {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.8s ease;
+}
+
+/* main tag */
+.main {
+    width: 100%;
+    background-color: #FF5200;
+    position: relative;
+}
+
+/* leftimg rightimg section */
+.left {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+}
+
+.right {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+}
+
+/* navbar section */
+.navbar {
+    padding: 30px 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.navbar img {
+    z-index: 10;
+    height: 45px;
+}
+
+.navlinks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.d3 {
+    border: 1px solid white;
+    padding: 10px 15px 10px 15px;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.signin {
+    margin-left: auto;
+    color: white;
+    background-color: black;
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.infoimg {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 60px 0;
+}
+
+.left,
+.right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 100%;
+    width: auto;
+}
+
+.infoimg {
+    text-align: center;
+    z-index: 2;
+    position: relative;
+    color: white;
+    font-size: 28px;
+}
+
+.inputs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.location {
+    padding: 15px;
+    font-size: 15px;
+    border-radius: 15px;
+    font-weight: 400;
+    width: 30%;
+}
+
+.location2 {
+    font-size: 15px;
+    font-weight: 400;
+    width: 50%;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.images {
+    width: 80%;
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    transition: all 1s ease;
+}
+
+.img1,
+.img2,
+.img3 {
+    height: 300px;
+    width: auto;
+}
+
+.foodoption {
+    padding: 50px;
+    width: 80%;
+    margin: auto;
+}
+
+.fodimg {
+    width: 100%;
+    height: 300px;
+    margin-top: 40px;
+}
+
+.foodoption h1 {
+    margin-top: 60px;
+    font-size: 40px;
+}
+
+.food-sec-2 {
+    padding: 30px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.fodimgnew {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.itemimg {
+    flex: 1 1 150px;
+}
+
+.nweh1 {
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.para {
+    margin-top: 20px;
+    color: gray;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Card section */
+.card {
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #d0c9c9;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    min-width: 300px;
+    flex-shrink: 0;
+}
+
+.card-img {
+    position: relative;
+}
+
+.card-img img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-img h2 {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+}
+
+.revive {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: green;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.info {
+    padding: 12px 0px 25px;
+}
+
+.infosec1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 3px 10px 3px;
+}
+
+.infosetion2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 3px 10px 3px;
+}
+
+.infosh3 h3 {
+    text-align: center;
+    color: white;
+    background-color: green;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.card-contianer {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding: 20px;
+    scrollbar-width: thin;
+}
+
+.card-contianer::-webkit-scrollbar {
+    height: 6px;
+}
+
+.card-contianer::-webkit-scrollbar-thumb {
+    background: #FF5200;
+    border-radius: 10px;
+}
+
+.cardh1 {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px 0px 30px;
+}
+
+.downloadimg img {
+    height: 100%;
+    width: 100%;
+}
+
+.downloadimg {
+    margin-top: 50px;
+}
+
+.cities h1 {
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.spans {
+    max-width: 80%;
+    margin: auto;
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.spans span {
+    border: 1px solid rgb(170, 166, 166);
+    padding: 25px 30px 25px 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.seemore {
+    padding: 25px 60px 25px 60px !important;
+    color: #FF5200;
+    font-size: larger;
+    text-align: center !important;
+    font-weight: 700;
+}
+
+footer {
+    margin-top: 40px;
+    background: rgb(240, 240, 245);
+}
+
+.foterlogo {
+    z-index: 10;
+    height: 45px;
+    background-color: #FF5200;
+    overflow: hidden;
+    margin-top: 50px;
+}
+
+.footercontianer {
+    display: flex;
+    margin: auto;
+    padding: 0px 20% 48px 15%;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footercontianer a {
+    text-decoration: none;
+    color: black;
+}
+
+.footercontianer h3 {
+    margin-top: 50px;
+}
+
+.compny {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    line-height: normal;
+}
+
+.contactus {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    line-height: normal;
+}
+
+.avablein {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    line-height: normal;
+}
+
+.life {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    line-height: normal;
+}
+
+.seprator {
+    height: 1px;
+    width: 90%;
+    margin: 0px auto;
+    background: rgba(2, 6, 12, 0.45);
+}
+
+.infoss {
+    padding-top: 50px;
+    display: flex;
+    width: 80%;
+    margin: auto;
+    gap: 20px;
+    text-align: center;
+    padding-bottom: 50px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.infoss img {
+    height: 50px;
+    width: auto;
+}
+
+/* Hamburger btn desktop */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    z-index: 100;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+
+/* media-query for mobile */
+
+
+
+
+
+
+@media (max-width: 1024px) {
+    .navbar {
+        max-width: 95%;
+        padding: 20px 10px;
+    }
+
+    .navlinks {
+        gap: 20px;
+    }
+
+    .d3 {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+
+    .signin {
+        font-size: 16px;
+        padding: 8px 20px;
+    }
+
+    .infoimg {
+        font-size: 22px;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .left,
+    .right {
+        height: 90%;
+        opacity: 0.5;
+    }
+
+    .images {
+        width: 95%;
+        gap: 15px;
+    }
+
+    .img1,
+    .img2,
+    .img3 {
+        height: 200px;
+    }
+
+    .foodoption {
+        width: 95%;
+        padding: 30px;
+    }
+
+    .foodoption h1 {
+        font-size: 30px;
+    }
+
+    .food-sec-2 {
+        width: 95%;
+        gap: 15px;
+    }
+
+    .fodimgnew {
+        height: 140px;
+    }
+
+    .card-contianer {
+        width: 95%;
+    }
+
+    .cardh1,
+    .nweh1 {
+        width: 95%;
+    }
+
+    .cities h1 {
+        width: 95%;
+    }
+
+    .spans {
+        max-width: 95%;
+        gap: 15px;
+    }
+
+    .footercontianer {
+        padding: 0px 5% 48px 5%;
+        gap: 30px;
+    }
+}
+
+/* ============================================
+   MOBILE - up to 768px
+   ============================================ */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        max-width: 100%;
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar img {
+        height: 35px;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .navlinks {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+        background-color: #FF5200;
+        padding: 15px 0;
+        align-items: flex-start;
+    }
+
+    .navlinks.open {
+        display: flex;
+    }
+
+    .d1, .d2, .d3 {
+        display: block;
+        font-size: 15px;
+        border: none;
+        padding: 0;
+    }
+
+    .d3 {
+        border: 1px solid white;
+        padding: 6px 12px;
+        border-radius: 8px;
+    }
+
+    .signin {
+        font-size: 14px;
+        padding: 8px 20px;
+        margin-left: 0;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 40px 20px;
+        min-height: 280px;
+    }
+
+    .left,
+    .right {
+        display: none;
+        /* Hide decorative images on mobile */
+    }
+
+    .infoimg {
+        font-size: 18px;
+        padding: 0 10px;
+    }
+
+    .infoimg h1 {
+        font-size: 22px;
+        line-height: 1.4;
+    }
+
+    .inputs {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .location,
+    .location2 {
+        width: 100%;
+        font-size: 14px;
+        padding: 12px 15px;
+    }
+
+    /* Slide images */
+    .images {
+        width: 100%;
+        padding: 0 15px;
+        gap: 12px;
+        overflow-x: auto;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        margin: 20px auto;
+    }
+
+    .images::-webkit-scrollbar {
+        height: 4px;
+    }
+
+    .images::-webkit-scrollbar-thumb {
+        background: #FF5200;
+        border-radius: 10px;
+    }
+
+    .img1,
+    .img2,
+    .img3 {
+        height: 150px;
+        min-width: 150px;
+        flex-shrink: 0;
+    }
+
+    /* Food options */
+    .foodoption {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    .foodoption h1 {
+        font-size: 22px;
+        margin-top: 20px;
+    }
+
+    .fodimg {
+        height: 200px;
+        margin-top: 20px;
+    }
+
+    /* Grocery section */
+    .nweh1 {
+        width: 90%;
+        font-size: 22px;
+        margin-top: 20px;
+    }
+
+    .food-sec-2 {
+        width: 100%;
+        padding: 15px;
+        gap: 12px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+
+    .food-sec-2::-webkit-scrollbar {
+        height: 4px;
+    }
+
+    .itemimg {
+        flex: 0 0 120px;
+        min-width: 120px;
+    }
+
+    .fodimgnew {
+        height: 120px;
+        width: 120px;
+    }
+
+    .para {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    /* Cards */
+    .cardh1 {
+        width: 90%;
+        font-size: 22px;
+        padding: 20px 0;
+    }
+
+    .card-contianer {
+        width: 100%;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .card {
+        min-width: 250px;
+        width: 250px;
+    }
+
+    .card-img img {
+        height: 160px;
+    }
+
+    /* Cities */
+    .cities h1 {
+        width: 90%;
+        font-size: 22px;
+        margin-top: 30px;
+    }
+
+    .spans {
+        max-width: 95%;
+        gap: 12px;
+    }
+
+    .spans span {
+        padding: 15px 18px;
+        font-size: 13px;
+    }
+
+    .seemore {
+        padding: 15px 30px !important;
+    }
+
+    /* Download banner */
+    .downloadimg {
+        margin-top: 30px;
+    }
+
+    /* Footer */
+    footer {
+        margin-top: 30px;
+    }
+
+    .footercontianer {
+        padding: 20px 20px 40px 20px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .fotimg {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .foterlogo {
+        margin-top: 20px;
+        height: 35px;
+    }
+
+    .footercontianer h3 {
+        margin-top: 25px;
+        font-size: 15px;
+    }
+
+    .compny,
+    .contactus,
+    .avablein,
+    .life {
+        flex: 1 1 40%;
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .infoss {
+        width: 90%;
+        padding-top: 30px;
+        padding-bottom: 30px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .infoss h2 {
+        font-size: 16px;
+    }
+
+    .infoss img {
+        height: 40px;
+    }
+}
+
+/* ============================================
+   SMALL MOBILE - up to 480px
+   ============================================ */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .infoimg h1 {
+        font-size: 18px;
+    }
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .location,
+    .location2 {
+        padding: 10px 12px;
+        font-size: 13px;
+        border-radius: 10px;
+    }
+
+    .foodoption h1,
+    .cardh1,
+    .nweh1,
+    .cities h1 {
+        font-size: 18px;
+    }
+
+    .card {
+        min-width: 220px;
+        width: 220px;
+    }
+
+    .compny,
+    .contactus,
+    .avablein,
+    .life {
+        flex: 1 1 45%;
+    }
+
+    .spans span {
+        padding: 12px 14px;
+        font-size: 12px;
+    }
+
+    .footercontianer a {
+        font-size: 12px;
+    }
+}
